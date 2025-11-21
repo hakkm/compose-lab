@@ -6,10 +6,10 @@ app = Flask(__name__)
 
 def get_db_connection():
     return psycopg2.connect(
-        host=os.getenv("POSTGRES_HOST", "db"),
-        database=os.getenv("POSTGRES_DB", "demo"),
-        user=os.getenv("POSTGRES_USER", "user1"),
-        password=os.getenv("POSTGRES_PASSWORD", "pass123"),
+        host="db",
+        database="demo",
+        user="user1",
+        password="pass123"
     )
 
 @app.route("/")

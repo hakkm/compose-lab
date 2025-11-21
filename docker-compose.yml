@@ -1,12 +1,12 @@
 services:
   web:
-    # add your web service configuration here
+    # write your web service configuration here
 
   db:
     image: postgres:15
     ports:
       - "5432:5432"
-    # don't change these environment variables below
+    # don't change the environment variables below
     environment:
       POSTGRES_DB: demo
       POSTGRES_USER: user1
