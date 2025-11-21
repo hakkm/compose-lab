@@ -15,3 +15,8 @@ services:
       POSTGRES_DB: demo
       POSTGRES_USER: user1
       POSTGRES_PASSWORD: pass123
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+
+volumes:
+  pgdata:
